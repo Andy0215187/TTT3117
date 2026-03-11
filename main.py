@@ -1,9 +1,9 @@
-from operator import sub
+# main.py
+def add(a, b):
+    return a + b
 
+def multiply(a, b):
+    return a * b
 
-a=10
-b=5
-c=sum([a,b])
-print(c)
-d= sub(a,b)
-print(d)
+print(f"Result: {add(5, 10)}")
+print(f"Multiplied: {multiply(5, 10)}")
